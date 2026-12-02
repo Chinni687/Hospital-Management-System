@@ -1,21 +1,19 @@
-# Hospital Management System
-Hospital Management System using MySQL, Php and Bootstrap
+# Health Care Management System
+
+A web-based Hospital and Health Care Management System built with PHP, MySQL, JavaScript, and Bootstrap to manage patient registrations, doctor appointments, prescriptions, and administrative records.
+
+## Key Enhancements & Contributions
+
+* **Client-Side Password Strength Validation:** Upgraded patient registration in `index.php` to enforce a minimum 8-character password length and real-time match confirmation before submission.
+* **Local PHP & MySQL Setup:** Configured the `myhmsdb` relational database schema (`admintb`, `doctb`, `patreg`, `appointmenttb`, `prestb`) to run smoothly on local PHP servers.
+
+## Features
+
+* **Patient Portal:** Self-registration, appointment booking, appointment history tracking, and prescription viewing.
+* **Doctor Dashboard:** View scheduled appointments, cancel appointments, and issue patient prescriptions.
+* **Admin Panel:** Manage doctors, view registered patients, track appointment logs, and review user queries.
 
 
-Video Demo : [Hospital Management System - Youtube](https://www.youtube.com/watch?v=W2XGSM5i9P8)
-
-Live Demo : [Hospital Management System - 000webhost by Kishan](https://kishan0725.000webhostapp.com)
-
-## Need to work on:
-
-1. Ability to accept the appointment by the doctor to acknowledge the patient that their appointment has been approved.
-2. User should not be allowed to register if he/she tries to provide the already registered email ID.
-3. The password should be encrypted and the password field shouldn't be displayed in the admin panel.
-4. Implementation of pagination for all the list view across the application.
-5. Bug fix - Bill payment receipt contains multiple record if the patient has associated with the same doctor multiple times.
-6. Addition of more fields in the prescription statement to make it more specific one.
-7. Addition of more details on payment - such as date of the payment made, amount paid, etc.
-8. Implementation of export button in admin module to export all details to an excel sheet.
 
 ## Prerequisites
 1. Install XAMPP web server
